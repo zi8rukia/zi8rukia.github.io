@@ -1,0 +1,1324 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牲生话正在直播视频_牲生话直播回放_牲生话正在直播视频观看</title>
+<meta name="description" content="牲生话正在直播视频官方站点，提供牲生话正在直播视频实时入口、直播时间表、精彩回放与主播解读，随时观看牲生话正在直播视频。" />
+<meta name="keywords" content="牲生话正在直播视频,牲生话直播回放,牲生话正在直播视频观看">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.shengshenghua-live.example/">
+<meta property="og:title" content="牲生话正在直播视频_牲生话直播回放_牲生话正在直播视频观看">
+<meta property="og:description" content="牲生话正在直播视频实时入口与回放合集，直播时间表、内容看点、观众互动一页看全。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --main:#12586b;
+  --main-detail:#0d4353;
+  --accent:#e0762f;
+  --accent-soft:#fbe7d6;
+  --ink:#14262b;
+  --ink-soft:#4a6167;
+  --line:#d9e2e5;
+  --bg:#f5f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,88,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h2{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem);}
+h3{font-size:clamp(1.05rem,.95rem + .4vw,1.25rem);}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,3vw,32px);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--main);background:rgba(18,88,107,.08);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+section{padding:clamp(40px,6vw,72px) 0;}
+.sec-head{max-width:760px;margin-bottom:clamp(22px,3vw,36px);}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.on{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}}
+
+/* 顶部进度 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--main),var(--accent));z-index:99;}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(245,248,249,.9);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;height:66px;}
+.logo{font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--main-detail);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(224,118,47,.18);animation:pulse 2.2s infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(224,118,47,.18);}50%{box-shadow:0 0 0 9px rgba(224,118,47,0);}}
+.nav-menu{display:flex;gap:.2rem;margin-left:auto;align-items:center;}
+.nav-menu a{
+  padding:.45rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:#fff;color:var(--main-detail);outline:none;}
+.nav-menu a.active{background:var(--main);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:12px;width:20px;height:2px;background:var(--main-detail);transition:transform .25s,opacity .2s;
+}
+.nav-toggle span:nth-child(1){top:15px;}
+.nav-toggle span:nth-child(2){top:21px;}
+.nav-toggle span:nth-child(3){top:27px;}
+.nav-toggle.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(circle at 85% 15%,rgba(224,118,47,.16),transparent 55%),
+    linear-gradient(160deg,#0d4353 0%,#12586b 55%,#1a7288 100%);
+  color:#eaf6f8;padding:clamp(46px,7vw,88px) 0 clamp(40px,6vw,72px);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(255,255,255,.10),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.75rem,1.2rem + 2.4vw,2.9rem);letter-spacing:.01em;margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:#ffd9b8;}
+.hero p.lead{color:#cfe4e9;font-size:clamp(.98rem,.9rem + .35vw,1.1rem);max-width:34em;}
+.hero .eyebrow{color:#ffd9b8;background:rgba(255,217,184,.14);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,118,47,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,118,47,.45);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf6f8;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+.btn:focus-visible{outline:3px solid #ffd9b8;outline-offset:2px;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.18);}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9b8;line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:#b8d5dc;}
+.hero-media{position:relative;}
+.hero-media img{border-radius:var(--radius);box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18);}
+.live-tag{
+  position:absolute;top:14px;left:14px;background:#e0762f;color:#fff;font-size:.76rem;font-weight:700;
+  padding:.28rem .7rem;border-radius:999px;display:flex;align-items:center;gap:.35rem;
+}
+.live-tag i{width:7px;height:7px;background:#fff;border-radius:50%;animation:blink 1.4s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.25;}}
+.hero-media figure{margin:0;}
+.hero-media figcaption{font-size:.78rem;color:#b8d5dc;margin-top:.6rem;text-align:right;}
+
+/* 统计条 */
+.metrics{background:#fff;border-bottom:1px solid var(--line);}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);}
+.metrics-grid div{background:#fff;padding:1.2rem 1.1rem;text-align:center;}
+.metrics-grid strong{display:block;font-size:1.45rem;color:var(--main);line-height:1.25;}
+.metrics-grid span{font-size:.82rem;color:var(--ink-soft);}
+
+/* 卡片通用 */
+.grid-cards{display:grid;gap:clamp(16px,2.2vw,24px);}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(18,88,107,.16);border-color:#b9d2d8;}
+.card-media{position:relative;aspect-ratio:16/10;background:#dde8ea;overflow:hidden;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:10px;left:10px;background:rgba(13,67,83,.86);color:#fff;font-size:.72rem;font-weight:700;
+  padding:.22rem .62rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:rgba(224,118,47,.92);}
+.card-body{padding:clamp(14px,1.8vw,20px);display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#6b838a;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.card-meta .spacer{flex:1;}
+.heart-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .72rem;font-size:.8rem;font-weight:700;
+  color:var(--ink-soft);cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.heart-btn:hover,.fav-btn:hover{border-color:var(--main);color:var(--main);}
+.heart-btn.on{background:#fde9ea;border-color:#e0737c;color:#c73b4a;}
+.fav-btn.on{background:#fff3e3;border-color:var(--accent);color:#b35a17;}
+.heart-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--main);outline-offset:2px;}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.86rem;
+  font-weight:600;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main);}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-box input{
+  flex:1 1 240px;min-width:0;padding:.62rem .95rem;border:1px solid var(--line);border-radius:12px;
+  font-family:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--main);outline-offset:1px;border-color:var(--main);}
+.result-tip{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+.empty-tip{
+  grid-column:1/-1;padding:2.2rem 1rem;text-align:center;color:var(--ink-soft);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* 时间表 */
+.schedule{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.schedule table{width:100%;border-collapse:collapse;font-size:.92rem;}
+.schedule th,.schedule td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+.schedule thead th{background:#eef5f7;color:var(--main-detail);font-size:.84rem;letter-spacing:.04em;}
+.schedule tbody tr:hover{background:#f7fbfc;}
+.schedule tbody tr:last-child td{border-bottom:none;}
+.time-pill{display:inline-block;background:var(--accent-soft);color:#a9541a;font-weight:700;font-size:.8rem;padding:.16rem .6rem;border-radius:8px;}
+.status-live{color:#c73b4a;font-weight:700;}
+
+/* 详情/长文 */
+.detail-grid{display:grid;grid-template-columns:1.55fr .95fr;gap:clamp(20px,3vw,40px);align-items:start;}
+.prose p{color:var(--ink-soft);margin:0 0 1em;}
+.prose h3{color:var(--main-detail);margin-top:1.6em;}
+.prose strong{color:var(--ink);}
+.aside-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(16px,2vw,24px);
+  box-shadow:var(--shadow);
+}
+.aside-card + .aside-card{margin-top:18px;}
+.aside-card h3{margin-top:0;font-size:1.02rem;}
+.aside-card ul li{padding:.5rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft);display:flex;gap:.5rem;}
+.aside-card ul li:last-child{border-bottom:none;}
+.aside-card ul li b{color:var(--main);font-variant-numeric:tabular-nums;}
+
+/* 亮点列表 */
+.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.feature-list article{background:#fff;padding:clamp(18px,2.2vw,26px);transition:background .25s;}
+.feature-list article:hover{background:#f7fbfc;}
+.feature-list .num{
+  display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border-radius:10px;
+  background:rgba(18,88,107,.1);color:var(--main);font-weight:800;font-size:.92rem;margin-bottom:.7rem;
+}
+.feature-list h3{font-size:1rem;margin-bottom:.35em;}
+.feature-list p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s;}
+.faq-item.open{border-color:#b9d2d8;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-family:inherit;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;gap:.8rem;align-items:flex-start;
+}
+.faq-q::after{
+  content:"+";margin-left:auto;font-size:1.2rem;color:var(--accent);font-weight:600;transition:transform .25s;line-height:1;
+}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-q:focus-visible{outline:2px solid var(--main);outline-offset:-3px;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{margin:0;padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.92rem;}
+
+/* 评论/互动 */
+.interact-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:clamp(18px,3vw,36px);align-items:start;}
+.comment-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(16px,2vw,26px);box-shadow:var(--shadow);}
+.comment-list{display:grid;gap:.9rem;margin-top:.6rem;}
+.comment{display:flex;gap:.8rem;align-items:flex-start;padding-bottom:.9rem;border-bottom:1px dashed var(--line);}
+.comment:last-child{border-bottom:none;padding-bottom:0;}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--main),#4aa0b6);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.86rem;flex:none;}
+.comment p{margin:.1rem 0 .2rem;font-size:.9rem;color:var(--ink-soft);}
+.comment .who{font-weight:700;color:var(--ink);font-size:.9rem;}
+.comment time{font-size:.76rem;color:#7c949b;}
+.like-line{margin-top:.3rem;display:flex;gap:.5rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.2rem .62rem;font-size:.78rem;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--main);color:var(--main);}
+.mini-btn.on{background:var(--main);border-color:var(--main);color:#fff;}
+.tool-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem;}
+
+/* 宣传带 */
+.cta-band{
+  background:linear-gradient(120deg,#0d4353,#12586b 60%,#1a7288);color:#eaf6f8;border-radius:var(--radius);
+  padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(18px,3vw,36px);align-items:center;
+  box-shadow:0 18px 44px rgba(13,67,83,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.4em;}
+.cta-band p{color:#cfe4e9;margin:0 0 1.1em;}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.4);}
+
+/* 页脚 */
+.site-footer{background:#0b2b34;color:#b8d5dc;padding:clamp(36px,5vw,60px) 0 24px;margin-top:clamp(20px,4vw,48px);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(18px,3vw,36px);}
+.footer-brand strong{color:#fff;font-size:1.08rem;display:block;margin-bottom:.6rem;}
+.footer-brand p{font-size:.88rem;margin:0;color:#9dbcc4;}
+.site-footer h4{color:#fff;font-size:.92rem;margin:0 0 .8em;letter-spacing:.04em;}
+.site-footer ul li{padding:.3rem 0;font-size:.88rem;}
+.site-footer a{color:#b8d5dc;}
+.site-footer a:hover{color:#ffd9b8;}
+.footer-bottom{
+  margin-top:clamp(24px,4vw,40px);padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8aaab3;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:clamp(14px,2vw,26px);bottom:clamp(14px,2vw,26px);width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;cursor:pointer;font-size:1.1rem;box-shadow:0 10px 24px rgba(18,88,107,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .28s;z-index:70;
+}
+#toTop.show{opacity:1;visibility:visible;transform:none;}
+#toTop:hover{background:var(--accent);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#0b2b34;color:#fff;
+  padding:.68rem 1.1rem;border-radius:999px;font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;visibility:hidden;transition:all .28s;z-index:95;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(10,32,38,.55);display:flex;align-items:center;justify-content:center;
+  padding:clamp(14px,3vw,32px);z-index:90;opacity:0;visibility:hidden;transition:all .25s;
+}
+.modal.show{opacity:1;visibility:visible;}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:clamp(20px,3vw,32px);
+  box-shadow:0 26px 60px rgba(0,0,0,.3);transform:translateY(14px);transition:transform .28s;max-height:86vh;overflow:auto;
+}
+.modal.show .modal-box{transform:none;}
+.modal-box h3{margin-top:0;color:var(--main-detail);}
+.modal-box p{color:var(--ink-soft);font-size:.92rem;}
+.modal-close{
+  float:right;border:none;background:#eef5f7;color:var(--main-detail);width:34px;height:34px;border-radius:50%;
+  cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal-close:hover{background:#dbe9ec;}
+.modal-box textarea,.modal-box input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-family:inherit;font-size:.92rem;
+  margin-bottom:.8rem;resize:vertical;color:var(--ink);background:#fbfdfd;
+}
+.modal-box textarea:focus,.modal-box input:focus{outline:2px solid var(--main);outline-offset:1px;border-color:var(--main);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-media{order:-1;}
+  .detail-grid{grid-template-columns:1fr;}
+  .interact-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .feature-list{grid-template-columns:repeat(2,1fr);}
+  .metrics-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:66px;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem clamp(16px,4vw,24px) 1rem;
+    box-shadow:0 14px 28px rgba(18,88,107,.12);
+    max-height:0;overflow:hidden;padding-top:0;padding-bottom:0;display:flex;
+    transition:max-height .32s ease,padding .32s ease;
+  }
+  .nav-menu.open{max-height:420px;padding-top:.6rem;padding-bottom:1rem;}
+  .nav-menu a{padding:.7rem .5rem;border-bottom:1px solid #f0f5f6;}
+  .nav-menu a:last-child{border-bottom:none;}
+  .g2,.g3{grid-template-columns:1fr;}
+  .feature-list{grid-template-columns:1fr;}
+  .metrics-grid{grid-template-columns:1fr 1fr;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats div strong{font-size:1.25rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .schedule th,.schedule td{padding:.7rem .8rem;font-size:.86rem;}
+  .schedule thead th:nth-child(4),.schedule tbody td:nth-child(4){display:none;}
+}
+@media (max-width:480px){
+  .metrics-grid{grid-template-columns:1fr;}
+  .btn{width:100%;justify-content:center;}
+  .hero-actions{gap:.6rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="牲生话正在直播视频 首页">
+      <span class="dot" aria-hidden="true"></span>牲生话正在直播视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="页内导航">
+      <a href="#top" class="active">直播入口</a>
+      <a href="#now">正在直播</a>
+      <a href="#schedule">直播时间表</a>
+      <a href="#replay">精彩回放</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">声场现场 · 实时连线</span>
+        <h1 id="heroTitle">牲生话正在直播视频，<em>此刻正在发生</em></h1>
+        <p class="lead">
+          这里汇集牲生话正在直播视频的实时入口、当日排期与完整回放合集。无论你关注的是语言表达的细节、现场节奏的把控，还是主播与观众的即时对话，打开这一页就能跟上正在直播的每一段内容。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#now">进入正在直播专区</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日直播时间表</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>今日直播场次</span></div>
+          <div><strong>1,860</strong><span>回放片段累计</span></div>
+          <div><strong>96.4%</strong><span>连线稳定率</span></div>
+          <div><strong>24 小时</strong><span>回放随时可看</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1200&q=70" alt="牲生话正在直播视频的直播间现场，主播面对镜头与观众实时连线的画面" width="1200" height="750" loading="eager">
+          <span class="live-tag"><i aria-hidden="true"></i>正在直播中</span>
+          <figcaption>直播间现场 · 实时画面</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="metrics" aria-label="平台运营数据">
+    <div class="wrap" style="padding-top:18px;padding-bottom:18px;">
+      <div class="metrics-grid">
+        <div><strong>2026/12/03</strong><span>排期更新日期</span></div>
+        <div><strong>28 个</strong><span>常驻直播主题</span></div>
+        <div><strong>1,240</strong><span>互动评论日新增</span></div>
+        <div><strong>7 天</strong><span>回放保留周期</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 正在直播 -->
+  <section id="now" aria-labelledby="nowTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">LIVE NOW</span>
+        <h2 id="nowTitle">牲生话正在直播视频 · 当前直播场次</h2>
+        <p>以下场次正处于直播或即将开播状态，可按主题筛选，也可输入关键词实时过滤。点击卡片中的互动按钮可以记录你喜欢的直播，方便下次回到这一页继续观看。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按主题筛选直播场次">
+        <button class="chip active" data-tag="all" type="button">全部主题</button>
+        <button class="chip" data-tag="语言" type="button">语言表达</button>
+        <button class="chip" data-tag="现场" type="button">现场节奏</button>
+        <button class="chip" data-tag="对话" type="button">观众对话</button>
+        <button class="chip" data-tag="实操" type="button">实操演示</button>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="liveSearch" placeholder="输入关键词过滤直播场次，例如：口播、连线、语速" aria-label="搜索直播场次" autocomplete="off">
+        <button class="btn btn-primary" type="button" id="searchBtn" style="width:auto;">筛选</button>
+      </div>
+      <p class="result-tip" id="resultTip">当前显示 6 个直播场次。</p>
+
+      <div class="grid-cards g3" id="liveGrid">
+        <article class="card" data-tag="语言" data-key="口播 语言 表达 开场 语速">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=70" alt="主播在麦克风前进行牲生话正在直播视频口播演练的近景" width="800" height="500" loading="lazy">
+            <span class="badge hot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>开场三十秒：把第一句话讲顺</h3>
+            <p>拆解开场白的信息密度与停顿位置，现场示范如何在牲生话正在直播视频里用一句自然的话把观众留住。</p>
+            <div class="card-meta">
+              <span>语言表达</span><span class="spacer"></span>
+              <button class="heart-btn" type="button" aria-label="喜欢这个场次">♥ 128</button>
+              <button class="fav-btn" type="button" aria-label="收藏这个场次">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="现场" data-key="节奏 现场 控场 镜头 切换">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="直播现场调音台与镜头的画面，对应牲生话正在直播视频的节奏控制" width="800" height="500" loading="lazy">
+            <span class="badge">即将开播</span>
+          </div>
+          <div class="card-body">
+            <h3>镜头切换的呼吸感：节奏怎么排</h3>
+            <p>从机位切换到话题转换，讲清现场节奏的三个锚点，帮你在真正的直播过程里不慌、不漏、不拖。</p>
+            <div class="card-meta">
+              <span>现场节奏</span><span class="spacer"></span>
+              <button class="heart-btn" type="button" aria-label="喜欢这个场次">♥ 96</button>
+              <button class="fav-btn" type="button" aria-label="收藏这个场次">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="对话" data-key="对话 连线 观众 提问 互动">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="直播间里观众连麦对话的场景，展示牲生话正在直播视频的互动环节" width="800" height="500" loading="lazy">
+            <span class="badge hot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>观众提问怎么接：不背稿的对话</h3>
+            <p>整理二十条高频观众提问，现场演示如何接话、如何追问、如何收束，让对话回到主题本身。</p>
+            <div class="card-meta">
+              <span>观众对话</span><span class="spacer"></span>
+              <button class="heart-btn" type="button" aria-label="喜欢这个场次">♥ 174</button>
+              <button class="fav-btn" type="button" aria-label="收藏这个场次">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="实操" data-key="实操 演示 设备 灯光 收音">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=70" alt="直播间声学布置与收音设备演示，用于牲生话正在直播视频的实操环节" width="800" height="500" loading="lazy">
+            <span class="badge">回放可看</span>
+          </div>
+          <div class="card-body">
+            <h3>收音与灯光的低成本方案</h3>
+            <p>用手机加一支指向麦就能完成的收音方案，配一盏柔光补足人脸，画面与声音同时到位。</p>
+            <div class="card-meta">
+              <span>实操演示</span><span class="spacer"></span>
+              <button class="heart-btn" type="button" aria-label="喜欢这个场次">♥ 83</button>
+              <button class="fav-btn" type="button" aria-label="收藏这个场次">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="语言" data-key="语速 停顿 气息 语音 清晰度">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=800&q=70" alt="录音棚内对着麦克风朗读的侧影，用于说明牲生话正在直播视频中的语速训练" width="800" height="500" loading="lazy">
+            <span class="badge">即将开播</span>
+          </div>
+          <div class="card-body">
+            <h3>语速与停顿：让每句话都听得清</h3>
+            <p>把每秒字数当作可测量指标，通过三段连读示范，找到现场说话不赶、不塌的舒适区间。</p>
+            <div class="card-meta">
+              <span>语言表达</span><span class="spacer"></span>
+              <button class="heart-btn" type="button" aria-label="喜欢这个场次">♥ 110</button>
+              <button class="fav-btn" type="button" aria-label="收藏这个场次">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="现场" data-key="现场 突发 应变 掉线 处理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="直播团队在后台紧盯监控画面的工作场景，对应牲生话正在直播视频的突发应变" width="800" height="500" loading="lazy">
+            <span class="badge">回放可看</span>
+          </div>
+          <div class="card-body">
+            <h3>掉线、卡顿与突发：现场应急预案</h3>
+            <p>从网络抖动到嘉宾临时缺席，逐条给出可执行的替代动作，让直播不因意外而中断节奏。</p>
+            <div class="card-meta">
+              <span>现场节奏</span><span class="spacer"></span>
+              <button class="heart-btn" type="button" aria-label="喜欢这个场次">♥ 67</button>
+              <button class="fav-btn" type="button" aria-label="收藏这个场次">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 直播时间表 -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">SCHEDULE</span>
+        <h2 id="scheduleTitle">今日直播时间表 · 牲生话直播排期</h2>
+        <p>排期按北京时间标注，开播前十五分钟开放签到。时间为常规安排，若有临时调整，会在直播入口以浮层方式同步提示。</p>
+      </div>
+      <div class="schedule reveal" role="region" aria-label="直播时间表" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">时间</th>
+              <th scope="col">场次主题</th>
+              <th scope="col">内容形态</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="time-pill">09:30 - 10:20</span></td>
+              <td>早间连线：把昨天的问题讲完</td>
+              <td>连线对话</td>
+              <td><span class="status-live">直播中</span></td>
+            </tr>
+            <tr>
+              <td><span class="time-pill">11:00 - 12:00</span></td>
+              <td>口播拆解：同一条内容的三版开场</td>
+              <td>语言演练</td>
+              <td>即将开播</td>
+            </tr>
+            <tr>
+              <td><span class="time-pill">14:00 - 15:10</span></td>
+              <td>现场复盘：一次断网之后的三分钟</td>
+              <td>案例复盘</td>
+              <td>待开播</td>
+            </tr>
+            <tr>
+              <td><span class="time-pill">16:30 - 17:20</span></td>
+              <td>观众提问专场：二十个问题逐个接</td>
+              <td>互动问答</td>
+              <td>待开播</td>
+            </tr>
+            <tr>
+              <td><span class="time-pill">19:30 - 21:00</span></td>
+              <td>晚间长场：从选题到开播的完整走一遍</td>
+              <td>实操演示</td>
+              <td>待开播</td>
+            </tr>
+            <tr>
+              <td><span class="time-pill">21:30 - 22:20</span></td>
+              <td>收官对谈：今天做得最好的与最该改的</td>
+              <td>对谈交流</td>
+              <td>待开播</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="result-tip" style="margin-top:1rem;">提示：时间表支持键盘聚焦浏览，使用 Tab 键可进入表格区域。</p>
+    </div>
+  </section>
+
+  <!-- 内容看点 -->
+  <section aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">HIGHLIGHTS</span>
+        <h2 id="featureTitle">为什么看牲生话正在直播视频</h2>
+        <p>直播的价值不只在“实时”，更在于能看见一个完整过程如何被拆开、被复述、被修正。下面六个方面，是本页内容长期保持可看性的原因。</p>
+      </div>
+      <div class="feature-list reveal">
+        <article>
+          <span class="num">01</span>
+          <h3>现场感优先</h3>
+          <p>不作精剪、不加字幕预演，保留现场说话时的犹豫与停顿，这些细节反而是最值得看的部分。</p>
+        </article>
+        <article>
+          <span class="num">02</span>
+          <h3>主题可回溯</h3>
+          <p>每场直播结束后按主题归档，七个工作日内均可回看，方便对照自己当天没听懂的那一段。</p>
+        </article>
+        <article>
+          <span class="num">03</span>
+          <h3>问题直接答</h3>
+          <p>观众提问由主持人当场挑选，不提前筛选，答不出的问题会记录并在后续场次补上。</p>
+        </article>
+        <article>
+          <span class="num">04</span>
+          <h3>方法可落地</h3>
+          <p>讲解都落到具体动作：停顿几秒、看哪里、先说哪句，听完当天就能在自己镜头前试一遍。</p>
+        </article>
+        <article>
+          <span class="num">05</span>
+          <h3>画质与音质并重</h3>
+          <p>采用双路备份与本地缓存，网络波动时优先保证声音不中断，保证信息传递完整。</p>
+        </article>
+        <article>
+          <span class="num">06</span>
+          <h3>不制造焦虑</h3>
+          <p>不渲染数据、不比较账号大小，只讨论内容本身如何说清楚，让观看成为一件轻松的事。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 回放 -->
+  <section id="replay" aria-labelledby="replayTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">REPLAY</span>
+        <h2 id="replayTitle">牲生话直播回放 · 近期精选片段</h2>
+        <p>错过直播也没关系。以下是近期较为完整的回放整理，按观看价值排序，适合通勤、午休这类整段时间使用。</p>
+      </div>
+      <div class="grid-cards g2 reveal">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70" alt="录音室中多人围坐讨论的回放画面，内容为牲生话直播回放的选题会" width="900" height="560" loading="lazy">
+            <span class="badge">回放 · 48 分钟</span>
+          </div>
+          <div class="card-body">
+            <h3>选题会全记录：从一个念头到直播框架</h3>
+            <p>完整呈现一场选题讨论的过程：如何否决不成熟的点子，如何把模糊的想法压缩成三句话的直播框架，以及在开播前最后一小时决定删掉哪一段。</p>
+            <div class="card-meta">
+              <span>2026/11/28</span><span class="spacer"></span>
+              <button class="heart-btn" type="button" aria-label="喜欢这条回放">♥ 205</button>
+              <button class="fav-btn" type="button" aria-label="收藏这条回放">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=900&q=70" alt="主播在直播间完成一场长时段直播后的回放定格，对应牲生话直播回放的完整场次" width="900" height="560" loading="lazy">
+            <span class="badge">回放 · 92 分钟</span>
+          </div>
+          <div class="card-body">
+            <h3>九十分钟不剪辑：一次完整的直播实录</h3>
+            <p>不跳段、不加转场，保留全部冷场与救场。看完可以对“直播到底是如何被撑起来的”有一个非常直观的判断，也更容易找到自己需要的片段。</p>
+            <div class="card-meta">
+              <span>2026/11/25</span><span class="spacer"></span>
+              <button class="heart-btn" type="button" aria-label="喜欢这条回放">♥ 163</button>
+              <button class="fav-btn" type="button" aria-label="收藏这条回放">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="线上连线讨论与屏幕共享的回放截图，用于牲生话直播回放的拆解环节" width="900" height="560" loading="lazy">
+            <span class="badge">回放 · 31 分钟</span>
+          </div>
+          <div class="card-body">
+            <h3>逐句拆解：一段被反复修改的开场</h3>
+            <p>同一段开场白现场改了四次，每次只调整一个变量：信息顺序、停顿长度、称呼方式、收尾落点。四版对比之后，差别一目了然。</p>
+            <div class="card-meta">
+              <span>2026/11/21</span><span class="spacer"></span>
+              <button class="heart-btn" type="button" aria-label="喜欢这条回放">♥ 141</button>
+              <button class="fav-btn" type="button" aria-label="收藏这条回放">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=70" alt="耳机与调音设备特写，展示牲生话直播回放中的声音处理细节" width="900" height="560" loading="lazy">
+            <span class="badge">回放 · 26 分钟</span>
+          </div>
+          <div class="card-body">
+            <h3>声音检查清单：开播前要过的六道关</h3>
+            <p>从环境底噪到监听音量，六项检查逐条演示，并给出听不出问题时如何用手机自测的替代方法，适合在家开播的人直接照做。</p>
+            <div class="card-meta">
+              <span>2026/11/18</span><span class="spacer"></span>
+              <button class="heart-btn" type="button" aria-label="喜欢这条回放">♥ 118</button>
+              <button class="fav-btn" type="button" aria-label="收藏这条回放">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 长文 -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guideTitle">观看指南：如何高效地看完一场牲生话正在直播视频</h2>
+        <p>直播信息量大、节奏快，若没有观看方法，很容易看完只记得热闹。下面从准备、观看、回看三个阶段，给出一套可执行的建议。</p>
+      </div>
+      <div class="detail-grid reveal">
+        <div class="prose">
+          <h3>一、开播前的十分钟准备</h3>
+          <p>观看一场直播之前，建议先想清楚一个问题：我今天要看的是什么。是语言表达上的具体做法，还是现场节奏的处理方式，或者只是想听听别人怎么应对观众提问。带着一个明确的问题进入直播间，注意力会自动筛掉无关信息，记住的内容也会明显更多。观看牲生话正在直播视频时，提前打开页面并停留在直播入口，可以避免开播瞬间因为刷新而错过开场那几句最关键的铺垫。</p>
+          <p>另外建议把手机或电脑的静音解除，并准备一个可以随时记下时间点的小工具。直播里最宝贵的信息往往在做示范的那一刻，如果能记下“大约在开场后第几分钟”，回放时就能直接定位，不必从头再看一遍。</p>
+
+          <h3>二、观看过程中的三个注意点</h3>
+          <p>第一是留意停顿。很多方法藏在停顿里：说话的人在哪里换气、在哪里故意留白、在哪里把语速提起来。把这些位置和自己平时的习惯对比，比单纯记结论更有用。第二是留意观众提问的环节，因为提问者的措辞通常比主持人的表述更接近真实场景，也就是说，问题本身就是很好的样本。第三是留意现场出现的小意外，比如一次卡顿、一次口误、一次被弹幕打断，看现场如何处理，这些内容在精剪过的视频里往往看不到，却最接近真实情境。</p>
+          <p>需要提醒的是，不要试图在直播过程中做完整的笔记。直播节奏不允许长时间低头，粗略记录关键词和大致时间点即可。更细致的整理，留给回放阶段。</p>
+
+          <h3>三、回放阶段怎么用</h3>
+          <p>回放的最大优势是可以暂停和重看。建议的做法是：第一次回放按正常倍速通看一遍，只做一件事——标记出三段你当时没听懂或没跟上的部分；第二次回放只针对这三段，逐句听，配合暂停，把每一句话的作用写下来；第三次回放，把这三段连起来看，注意力放在段与段之间的过渡上。这样处理过后，一次回放的价值往往超过看三场直播。回放内容按主题归档，牲生话直播回放页面会标注时长与日期，方便按需挑选。</p>
+
+          <h3>四、不同人群的观看建议</h3>
+          <p>刚开始接触直播的人，建议先看“现场节奏”与“突发应变”两类内容，先建立对现场的基本认知，再进入方法层面的学习；已经开播一段时间、遇到瓶颈的人，建议优先看“语言表达”与“观众对话”，因为瓶颈往往不在技术，而在于不知道该说什么、怎么说下去；把直播当作长期记录方式的人，可以重点看选题与复盘相关的内容，理解一个内容从念头到呈现的完整链条。</p>
+          <p>此外，不建议连续看四场以上从零开始讲起的入门内容。方法讲得再多，最终还是要回到自己的镜头前练一遍。看直播的作用是缩短试错时间，而不是替代试错。</p>
+
+          <h3>五、关于互动与反馈</h3>
+          <p>在牲生话正在直播视频的直播间里，观众提问会实时进入主持人的备选池。如果一个问题当场没有被选中，也不必重复刷屏，可在本页的互动区留下，或留待后续的问答专场。互动区的设计是为了把评论区变成一个可回看的问题清单，而不是即时聊天的替代品。页面上每条评论都可以单独点赞，点赞数会即时变化，便于管理者判断哪些问题被更多人关心。</p>
+        </div>
+
+        <aside>
+          <div class="aside-card">
+            <h3>本页内容速览</h3>
+            <ul>
+              <li><b>01</b><span>直播入口与当前场次筛选</span></li>
+              <li><b>02</b><span>今日时间表与开播状态</span></li>
+              <li><b>03</b><span>近期回放精选与时长</span></li>
+              <li><b>04</b><span>观看准备与回放使用方法</span></li>
+              <li><b>05</b><span>常见问题与互动留言</span></li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>排期更新提示</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:0 0 .8rem;">最近一次排期更新于 2026 年 12 月 3 日，共调整两场：新增“声音检查清单”回放，晚间长场提前十分钟开播。</p>
+            <button class="btn btn-primary" type="button" id="copyLinkBtn" style="width:100%;justify-content:center;">复制本页链接</button>
+          </div>
+          <div class="aside-card">
+            <h3>投稿与线索</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:0 0 .8rem;">有想看的具体主题或想讨论的问题，可以通过投稿入口提交，编辑会在下一次选题会上集中处理。</p>
+            <button class="btn btn-ghost" type="button" id="submitBtn" style="width:100%;justify-content:center;background:#eef5f7;color:var(--main-detail);border-color:var(--line);">打开投稿入口</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动区 -->
+  <section aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">TALK</span>
+        <h2 id="talkTitle">观众留言与反馈</h2>
+        <p>下面三条是近期较有代表性的留言。每条都可以点赞，点赞数会实时更新；也可以把有价值的留言分享给同一时间在看直播的朋友。</p>
+      </div>
+      <div class="interact-grid reveal">
+        <div class="comment-card" id="commentCard">
+          <h3 style="margin-top:0;">最新留言</h3>
+          <div class="comment-list" id="commentList">
+            <div class="comment">
+              <span class="avatar" aria-hidden="true">林</span>
+              <div>
+                <span class="who">林同学</span> <time>2026/12/03 10:12</time>
+                <p>今天开场那一段把停顿讲得很清楚，看完回去自己录了一遍，确实比原来顺畅。想问下如果语速天生偏快，是不是应该从呼吸开始调整？</p>
+                <div class="like-line">
+                  <button class="mini-btn" type="button" data-like="1">赞 24</button>
+                  <button class="mini-btn" type="button" data-reply="林同学">回复</button>
+                </div>
+              </div>
+            </div>
+            <div class="comment">
+              <span class="avatar" aria-hidden="true">周</span>
+              <div>
+                <span class="who">周先生</span> <time>2026/12/03 11:38</time>
+                <p>回放里那个现场掉线的处理很实用，尤其是把话题提前切过去这一步。看过不少直播，第一次有内容把应急预案讲得这么具体。</p>
+                <div class="like-line">
+                  <button class="mini-btn" type="button" data-like="2">赞 31</button>
+                  <button class="mini-btn" type="button" data-reply="周先生">回复</button>
+                </div>
+              </div>
+            </div>
+            <div class="comment">
+              <span class="avatar" aria-hidden="true">许</span>
+              <div>
+                <span class="who">许小满</span> <time>2026/12/03 13:05</time>
+                <p>建议后面加一场专门讲观众提问怎么接的，那种“答不上来但要先接住”的情况，我遇到好多次，每次都尴尬。可以先做一次投稿征集吗？</p>
+                <div class="like-line">
+                  <button class="mini-btn" type="button" data-like="3">赞 18</button>
+                  <button class="mini-btn" type="button" data-reply="许小满">回复</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tool-row">
+            <button class="mini-btn" type="button" id="expandMore">展开更多留言</button>
+            <button class="mini-btn" type="button" id="reportBtn">举报反馈</button>
+            <button class="mini-btn" type="button" id="authorBtn">了解主持人</button>
+            <button class="mini-btn" type="button" id="shareBtn">分享提示</button>
+          </div>
+        </div>
+
+        <div class="aside-card">
+          <h3>互动说明</h3>
+          <p style="font-size:.9rem;color:var(--ink-soft);">留言区用于收集与直播内容相关的问题与建议。所有留言会在直播结束后统一整理，其中被点赞较多的问题将优先安排在下一场连线中回应。</p>
+          <ul>
+            <li><b>1</b><span>每条留言可点赞一次，点击后数字更新</span></li>
+            <li><b>2</b><span>被选中的问题会标注在直播画面角落</span></li>
+            <li><b>3</b><span>复制链接与分享会生成可回访的地址提示</span></li>
+            <li><b>4</b><span>不当内容可通过举报入口反馈</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>观看牲生话正在直播视频时较常遇到的疑问，都在这里。</p>
+      </div>
+      <div class="faq reveal" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播已经开始了，现在进来会不会跟不上？</button>
+          <div class="faq-a"><p>不会。每场直播在开场后十五分钟内不进入需要上下文的内容，主持人会简要复述主题与前面讲过什么，因此中途进入也能接上。若确实错过关键部分，可在本页回放区域按主题找到对应片段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">回放会保留多久？找不到某一场怎么办？</button>
+          <div class="faq-a"><p>回放常规保留七个工作日，较受欢迎的场次会延长保留并整理成精选片段。若某一场已经下线但仍有观看需要，可通过投稿入口说明场次与日期，编辑会视情况重新开放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机观看时画面卡顿，有什么改善办法？</button>
+          <div class="faq-a"><p>建议优先切换至稳定的无线网络，并关闭后台占用带宽的应用。直播端采用声音优先策略，网络波动时会先保住音频，因此卡顿过程中仍可正常听内容，画面随后自动恢复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在直播间里提问题吗？</button>
+          <div class="faq-a"><p>可以。直播过程中的提问会进入实时备选池，由主持人挑选现场回应。如果当场未被选中，可在本页留言区留下，并说明问题所属主题，后续问答专场会集中处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直播时间表经常变化吗？</button>
+          <div class="faq-a"><p>常规场次固定，偶有调整主要集中在晚间长场与新增主题。每次调整后本页时间表会同步更新，页面底部也会显示最近一次排期更新日期，便于核对。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宣传带 -->
+  <section aria-labelledby="ctaTitle" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="ctaTitle">把下一次直播留在日历里</h2>
+          <p>晚间长场通常包含当天最完整的内容，建议提前收藏本页。开播前十五分钟回到直播入口，就能直接看到当前场次与签到状态，不必再翻找链接。</p>
+          <div class="hero-actions" style="margin-top:0;">
+            <a class="btn btn-primary" href="#now">回到直播入口</a>
+            <button class="btn btn-ghost" type="button" id="ctaCopyBtn">复制并收藏本页</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="观众在屏幕前观看牲生话正在直播视频的场景" width="800" height="500" loading="lazy" style="border-radius:14px;border:1px solid rgba(255,255,255,.2);">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>牲生话正在直播视频</strong>
+        <p>专注现场发音与直播节奏的长期记录。每天一场连线、一场拆解，把“怎么把话说清楚”拆成可以练习的动作。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#now">正在直播</a></li>
+          <li><a href="#schedule">直播时间表</a></li>
+          <li><a href="#replay">精彩回放</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容主题</h4>
+        <ul>
+          <li><a href="#now">语言表达</a></li>
+          <li><a href="#now">现场节奏</a></li>
+          <li><a href="#now">观众对话</a></li>
+          <li><a href="#now">实操演示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">投稿入口</a></li>
+          <li><a href="#guide">排期更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 牲生话正在直播视频 · 保留所有权利</span>
+      <span>排期更新日期：2026/12/03 · 内容以实时直播为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="submitModal" aria-label="关闭投稿弹窗">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>把你希望在直播里看到的具体主题写下来，越具体越容易被安排。也可以附上一个你自己遇到的现场问题。</p>
+    <input type="text" id="submitTopic" placeholder="投稿主题，例如：观众答不上来时如何接话" aria-label="投稿主题">
+    <textarea id="submitDetail" rows="4" placeholder="补充说明：场景、你的困惑、希望被回应的问题" aria-label="投稿说明"></textarea>
+    <button class="btn btn-primary" type="button" id="submitConfirm" style="width:100%;justify-content:center;">提交投稿</button>
+  </div>
+</div>
+
+<!-- 举报弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="reportModal" aria-label="关闭举报弹窗">✕</button>
+    <h3 id="reportTitle">举报反馈</h3>
+    <p>如果看到与直播内容无关、重复刷屏或有误导性的留言，请说明具体问题，我们会尽快处理。</p>
+    <textarea id="reportText" rows="3" placeholder="请描述需要处理的内容与位置" aria-label="举报说明"></textarea>
+    <button class="btn btn-primary" type="button" id="reportConfirm" style="width:100%;justify-content:center;">提交反馈</button>
+  </div>
+</div>
+
+<!-- 主持人信息弹窗 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="authorModal" aria-label="关闭主持人信息弹窗">✕</button>
+    <h3 id="authorTitle">主持人介绍</h3>
+    <p>本页直播的主持人从事现场语音与直播节奏相关工作多年，习惯在直播中直接演示而不是先讲结论。日常负责连线、口播拆解与复盘三类内容，偏爱能当场试一遍的方法。</p>
+    <p>主持风格较为平实，允许冷场、允许卡壳，也允许把没想清楚的地方当场说出来，再一起理顺。观众提问通常在每场后段集中处理，未被回应的会记录到下一次。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.shengshenghua-live.example/#website",
+      "name":"牲生话正在直播视频",
+      "url":"https://www.shengshenghua-live.example/",
+      "description":"牲生话正在直播视频官方站点，提供实时直播入口、直播时间表、精彩回放与观看指南。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.shengshenghua-live.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.shengshenghua-live.example/#org",
+      "name":"牲生话正在直播视频",
+      "url":"https://www.shengshenghua-live.example/",
+      "description":"专注于现场发音、直播节奏与观众对话的长期直播内容机构。",
+      "foundingDate":"2026-12-03"
+    },
+    {
+      "@type":"BroadcastService",
+      "name":"牲生话正在直播视频",
+      "broadcastDisplayName":"牲生话正在直播视频",
+      "inLanguage":"zh-CN",
+      "provider":{"@id":"https://www.shengshenghua-live.example/#org"},
+      "areaServed":"CN"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 进度条 */
+  var progress = document.getElementById('progress');
+  function updateProgress(){
+    var doc = document.documentElement;
+    var h = doc.scrollHeight - window.innerHeight;
+    var p = h > 0 ? (window.scrollY / h) * 100 : 0;
+    progress.style.width = p + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  updateProgress();
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navMenu.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(navMenu.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    for(var i = 0; i < sections.length; i++){
+      if(sections[i] && sections[i].offsetTop <= pos) idx = i;
+    }
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function toggleTop(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }
+  window.addEventListener('scroll', toggleTop, {passive:true});
+  toggleTop();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 卡片点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var heart = e.target.closest('.heart-btn');
+    if(heart){
+      var text = heart.textContent.trim();
+      var num = parseInt(text.replace(/\D/g,''), 10) || 0;
+      if(heart.classList.contains('on')){
+        heart.classList.remove('on');
+        heart.textContent = '♥ ' + (num - 1);
+      }else{
+        heart.classList.add('on');
+        heart.textContent = '♥ ' + (num + 1);
+      }
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      if(fav.classList.contains('on')){
+        fav.classList.remove('on');
+        fav.textContent = '☆ 收藏';
+      }else{
+        fav.classList.add('on');
+        fav.textContent = '★ 已收藏';
+      }
+      return;
+    }
+    var likeLine = e.target.closest('[data-like]');
+    if(likeLine){
+      var m = likeLine.textContent.match(/\d+/);
+      var n = m ? parseInt(m[0], 10) : 0;
+      if(likeLine.classList.contains('on')){
+        likeLine.classList.remove('on');
+        likeLine.textContent = '赞 ' + (n - 1);
+      }else{
+        likeLine.classList.add('on');
+        likeLine.textContent = '赞 ' + (n + 1);
+      }
+      return;
+    }
+    var reply = e.target.closest('[data-reply]');
+    if(reply){
+      showToast('已记下你要回复「' + reply.getAttribute('data-reply') + '」，留言区将同步展示。');
+      return;
+    }
+  });
+
+  /* 主题筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#liveGrid .card'));
+  var searchInput = document.getElementById('liveSearch');
+  var resultTip = document.getElementById('resultTip');
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '没有找到匹配的直播场次，换个关键词试试，例如“停顿”“连线”“收音”。';
+  emptyTip.style.display = 'none';
+  document.getElementById('liveGrid').appendChild(emptyTip);
+
+  var activeTag = 'all';
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all' || tag === activeTag);
+      var qOk = (!q || key.toLowerCase().indexOf(q) !== -1);
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultTip.textContent = '当前显示 ' + shown + ' 个直播场次。';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选直播场次。');
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = q.nextElementSibling;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  /* 展开更多留言 */
+  var expandBtn = document.getElementById('expandMore');
+  var commentList = document.getElementById('commentList');
+  var extraAdded = false;
+  expandBtn.addEventListener('click', function(){
+    if(extraAdded){
+      showToast('已经显示全部留言。');
+      return;
+    }
+    extraAdded = true;
+    var extra = [
+      {a:'陈', n:'陈小鹿', t:'2026/12/03 14:20', p:'看完时间表发现晚间那场时间刚好，已经在日历里标好了。希望能多讲一点关于临场换题的处理。'},
+      {a:'孟', n:'孟老师', t:'2026/12/03 15:02', p:'回放里的声音检查清单很实用，尤其用手机自测底噪那一段，比看文字清楚多了。'}
+    ];
+    extra.forEach(function(c, i){
+      var div = document.createElement('div');
+      div.className = 'comment';
+      div.innerHTML = '<span class="avatar" aria-hidden="true">' + c.a + '</span><div><span class="who">' + c.n + '</span> <time>' + c.t + '</time><p>' + c.p + '</p><div class="like-line"><button class="mini-btn" type="button" data-like="x' + i + '">赞 0</button><button class="mini-btn" type="button" data-reply="' + c.n + '">回复</button></div></div>';
+      commentList.appendChild(div);
+    });
+    expandBtn.textContent = '已展开全部留言';
+    expandBtn.classList.add('on');
+    showToast('已展开更多留言。');
+  });
+
+  /* 复制链接 */
+  function copyLink(text, tip){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(tip);
+      }).catch(function(){
+        fallbackCopy(text, tip);
+      });
+    }else{
+      fallbackCopy(text, tip);
+    }
+  }
+  function fallbackCopy(text, tip){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+    showToast(tip);
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    copyLink(location.href, '页面链接已复制，可以发给同样在看直播的朋友。');
+  });
+  document.getElementById('ctaCopyBtn').addEventListener('click', function(){
+    copyLink(location.href, '已复制本页链接，建议加入收藏夹或日历提醒。');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：把本页链接发给朋友，开播前十五分钟可一起进入直播入口。');
+  });
+
+  /* 弹窗控制 */
+  var modals = {
+    submitModal: document.getElementById('submitModal'),
+    reportModal: document.getElementById('reportModal'),
+    authorModal: document.getElementById('authorModal')
+  };
+  function openModal(id){
+    modals[id].classList.add('show');
+    document.body.style.overflow = 'hidden';
+    var btn = modals[id].querySelector('.modal-close');
+    if(btn) btn.focus();
+  }
+  function closeModal(id){
+    modals[id].classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.getElementById('authorBtn').addEventListener('click', function(){ openModal('authorModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  Object.keys(modals).forEach(function(id){
+    modals[id].addEventListener('click', function(e){
+      if(e.target === modals[id]) closeModal(id);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      Object.keys(modals).forEach(function(id){
+        if(modals[id].classList.contains('show')) closeModal(id);
+      });
+    }
+  });
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var topic = document.getElementById('submitTopic').value.trim();
+    if(!topic){
+      showToast('请先填写投稿主题，再提交。');
+      return;
+    }
+    document.getElementById('submitTopic').value = '';
+    document.getElementById('submitDetail').value = '';
+    closeModal('submitModal');
+    showToast('投稿已记录，将在下一次选题会上集中处理。');
+  });
+  document.getElementById('reportConfirm').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(!txt){
+      showToast('请简要描述需要处理的问题。');
+      return;
+    }
+    document.getElementById('reportText').value = '';
+    closeModal('reportModal');
+    showToast('反馈已提交，我们会尽快核实处理。');
+  });
+
+  /* 滚动显现 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('on');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('on'); });
+  }
+})();
+</script>
+</body>
+                        </html>
